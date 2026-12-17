@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:38:43.106Z",
+  "generated_at": "2026-12-17T14:41:19.685Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -57,6 +57,19 @@
       "last_pushed_at": "2026-12-17T14:38:40.273Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-12-17T14:41:16.943Z",
+      "last_pushed_at": "2026-12-17T14:41:16.943Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
